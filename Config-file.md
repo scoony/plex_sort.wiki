@@ -1,4 +1,4 @@
-#### Basic Settings
+```#### Basic Settings
 crontab_activation="yes" ## yes or no (blank = no)
 crontab_entry="" ## for custom settings
 mount_folder="/mnt" ## where all your drives are mounted
@@ -36,3 +36,4 @@ FileBot_Series_UHD="Series_HDLIGHT"
 #### Plex Settings
 plex_token="" ## will be generated automatically
 plex_port="" ## will be generated automatically
+```
