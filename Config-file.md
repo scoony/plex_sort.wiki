@@ -1,3 +1,5 @@
+Example:
+
 ```#### Basic Settings
 crontab_activation="yes" ## yes or no (blank = no)
 crontab_entry="" ## for custom settings
